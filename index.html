@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="پارس کاپیر؛ تأمین‌کننده انجیر استهبان، زعفران و محصولات منتخب ایرانی برای بازارهای داخلی و بین‌المللی.">
+<title>Pars Caper | پارس کاپیر</title>
+<style>
+:root{--green:#173d32;--green2:#245847;--gold:#bd9852;--cream:#f7f5ef;--ink:#202a25;--muted:#6d766f;--line:#e7e4da}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#fff;color:var(--ink);line-height:1.85}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;color:var(--green);font-weight:800;letter-spacing:.5px}
+.mark{width:42px;height:42px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:Georgia,serif;font-size:21px}
+.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:2px;font-weight:500}
+nav{display:flex;gap:25px;color:#46534c;font-size:13px}nav a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 20px;border-radius:4px;background:var(--green);color:white;border:1px solid var(--green);font:inherit;font-size:13px;cursor:pointer;transition:.2s}
+.btn:hover{background:var(--green2);transform:translateY(-1px)}.btn.outline{background:transparent;color:var(--green)}.btn.gold{background:var(--gold);border-color:var(--gold);color:#18271f}
+.hero{background:linear-gradient(110deg,rgba(13,40,31,.94),rgba(22,59,46,.80)),url('https://images.unsplash.com/photo-1518843875459-f738682238a6?auto=format&fit=crop&w=1800&q=85') center/cover;color:#fff;padding:100px 0 94px}
+.hero-inner{max-width:720px}.eyebrow{color:#d7bd86;font-size:12px;letter-spacing:2px;font-weight:bold}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.35;margin:18px 0}.hero p{color:#e1e8e2;max-width:620px;font-size:16px;margin:0 0 28px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap}
+.hero .outline{border-color:#d8dfd8;color:white}
+.stats{background:var(--cream);padding:24px 0}.statrow{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center}.stat strong{display:block;color:var(--green);font-size:21px}.stat span{font-size:12px;color:var(--muted)}
+section{padding:76px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head .eyebrow{color:var(--gold)}h2{font-size:30px;color:var(--green);margin:7px 0 10px}.section-head p{color:var(--muted);font-size:14px;margin:0}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.product{border:1px solid var(--line);background:#fff;transition:.2s}.product:hover{transform:translateY(-4px);box-shadow:0 12px 30px #152b1d12}
+.product-img{height:205px;background:#eee;overflow:hidden}.product-img img{width:100%;height:100%;object-fit:cover;display:block}.product-body{padding:20px}.tag{font-size:10px;color:var(--gold);letter-spacing:1px}.product h3{margin:6px 0;color:var(--green);font-size:18px}.product p{font-size:13px;color:var(--muted);min-height:48px;margin:0 0 16px}.product .btn{width:100%}
+.about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-art{min-height:360px;background:linear-gradient(135deg,#183f32,#2b624d);position:relative;display:grid;place-items:center;color:#e3cc9d;text-align:center;padding:30px}
+.about-art:before,.about-art:after{content:"";position:absolute;border:1px solid #c4a66a66;inset:18px}.about-art:after{inset:28px}.about-art div{position:relative;z-index:1}.about-art b{font:46px Georgia,serif;display:block;letter-spacing:4px}.about-art span{font-size:12px;letter-spacing:3px}
+.about-copy p{color:var(--muted);font-size:14px}.checks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.check{font-size:13px;color:var(--green)}.check:before{content:"✓";color:var(--gold);font-weight:bold;margin-left:8px}
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.value{padding:25px;border:1px solid var(--line);text-align:center}.value b{color:var(--green);font-size:16px}.value p{color:var(--muted);font-size:12px;margin-bottom:0}
+.cta{background:var(--green);color:#fff;text-align:center;padding:58px 20px}.cta h2{color:#fff}.cta p{color:#d5e0d8;font-size:14px;margin:0 auto 22px;max-width:650px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px}.contact-card{background:var(--cream);padding:26px}.contact-card h3{color:var(--green);margin-top:0}.contact-card p{color:var(--muted);font-size:13px}.field{width:100%;padding:12px;border:1px solid var(--line);background:white;font:inherit;margin:6px 0 12px;border-radius:3px}.note{font-size:11px;color:var(--muted)}
+footer{background:#102d24;color:#dce4de;padding:32px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.foot small{color:#aebdb4}
+.cartbar{position:fixed;bottom:18px;left:18px;z-index:8;background:var(--gold);color:#142b21;border:0;border-radius:30px;padding:12px 18px;font:inherit;font-weight:bold;box-shadow:0 5px 20px #0002;cursor:pointer}
+.toast{position:fixed;bottom:78px;left:18px;background:#142f26;color:white;padding:10px 15px;border-radius:4px;font-size:12px;opacity:0;pointer-events:none;transition:.2s}.toast.show{opacity:1}
+@media(max-width:760px){nav{display:none}.nav{height:66px}.hero{padding:70px 0}.products{grid-template-columns:1fr}.product-img{height:230px}.about-grid,.contact-grid{grid-template-columns:1fr}.about-art{min-height:260px}.values{grid-template-columns:1fr}.statrow{gap:8px}.stat strong{font-size:17px}section{padding:55px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#home"><span class="mark">P</span><span>پارس کاپیر<small>PARS CAPER</small></span></a>
+<nav><a href="#home">خانه</a><a href="#products">محصولات</a><a href="#about">درباره ما</a><a href="#values">مزیت‌ها</a><a href="#contact">تماس با ما</a></nav>
+<a class="btn" href="#contact">درخواست همکاری</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-inner">
+<div class="eyebrow">PERSIAN QUALITY · GLOBAL CONNECTIONS</div>
+<h1>طعم اصالت ایران،<br>برای بازارهای جهان</h1>
+<p>پارس کاپیر با تمرکز بر تأمین انجیر، زعفران و محصولات منتخب ایرانی، پلی میان کیفیت تولیدکنندگان و نیاز بازارهای داخلی و بین‌المللی است.</p>
+<div class="hero-actions"><a class="btn gold" href="#products">مشاهده محصولات</a><a class="btn outline" href="#about">آشنایی با پارس کاپیر</a></div>
+</div></div></section>
+<div class="stats"><div class="wrap statrow">
+<div class="stat"><strong>کیفیت ایرانی</strong><span>توجه به اصالت و انتخاب محصول</span></div>
+<div class="stat"><strong>تأمین مستقیم</strong><span>ارتباط با مبدأ تولید</span></div>
+<div class="stat"><strong>نگاه بین‌المللی</strong><span>آماده همکاری با بازارهای جهانی</span></div>
+</div></div>
+<section id="products"><div class="wrap">
+<div class="section-head"><div class="eyebrow">OUR PRODUCTS</div><h2>محصولات ما</h2><p>محصولات منتخب پارس کاپیر با تمرکز بر کیفیت، اصالت و قابلیت عرضه در بازارهای مختلف</p></div>
+<div class="products">
+<article class="product"><div class="product-img"><img src="https://images.unsplash.com/photo-1596591606975-97ee5cef3a1e?auto=format&fit=crop&w=900&q=85" alt="انجیر خشک"></div><div class="product-body"><span class="tag">DRIED FIGS</span><h3>انجیر خشک ایرانی</h3><p>انجیر منتخب منطقه استهبان در استان فارس؛ مناسب عرضه و همکاری عمده.</p><button class="btn" onclick="add('انجیر خشک ایرانی')">افزودن به درخواست</button></div></article>
+<article class="product"><div class="product-img"><img src="https://images.unsplash.com/photo-1615485500704-8e990f9900f4?auto=format&fit=crop&w=900&q=85" alt="زعفران"></div><div class="product-body"><span class="tag">SAFFRON</span><h3>زعفران ایرانی</h3><p>زعفران اصیل ایرانی برای مشتریان و کسب‌وکارهایی که به کیفیت اهمیت می‌دهند.</p><button class="btn" onclick="add('زعفران ایرانی')">افزودن به درخواست</button></div></article>
+<article class="product"><div class="product-img"><img src="https://images.unsplash.com/photo-1506368249639-73a05d6f6488?auto=format&fit=crop&w=900&q=85" alt="بذر زعفران"></div><div class="product-body"><span class="tag">SAFFRON CORM</span><h3>پیاز زعفران</h3><p>محصول مرتبط با زعفران برای متقاضیان تأمین و همکاری در این حوزه.</p><button class="btn" onclick="add('پیاز زعفران')">افزودن به درخواست</button></div></article>
+</div><p class="note" style="text-align:center;margin-top:18px">مشخصات فنی، درجه‌بندی، بسته‌بندی، حداقل سفارش و قیمت با توجه به درخواست مشتری ارائه می‌شود.</p>
+</div></section>
+<section class="about" id="about"><div class="wrap about-grid">
+<div class="about-art"><div><b>PARS<br>CAPER</b><span>AUTHENTIC IRANIAN PRODUCTS</span></div></div>
+<div class="about-copy"><div class="eyebrow">ABOUT US</div><h2>درباره پارس کاپیر</h2>
+<p>پارس کاپیر یک مجموعه فعال در زمینه تأمین و عرضه محصولات ایرانی است که با تکیه بر شناخت مبدأ تولید و اهمیت کیفیت، برای ایجاد همکاری‌های تجاری پایدار فعالیت می‌کند.</p>
+<p>تمرکز اصلی ما بر انجیر منطقه استهبان فارس و زعفران ایرانی است؛ محصولاتی ارزشمند که ظرفیت حضور در بازارهای داخلی و بین‌المللی را دارند.</p>
+<div class="checks"><div class="check">توجه به کیفیت محصول</div><div class="check">ارتباط با مبدأ تأمین</div><div class="check">همکاری عمده و تجاری</div><div class="check">پاسخ‌گویی به بازارهای صادراتی</div></div>
+</div></div></section>
+<section id="values"><div class="wrap"><div class="section-head"><div class="eyebrow">WHY PARS CAPER</div><h2>اصول همکاری ما</h2><p>پایه یک همکاری موفق، شفافیت و شناخت دقیق نیاز مشتری است.</p></div>
+<div class="values"><div class="value"><b>اصالت محصول</b><p>توجه به مبدأ، هویت و ویژگی‌های محصولات ایرانی</p></div><div class="value"><b>شفافیت تجاری</b><p>ارائه اطلاعات محصول و شرایط همکاری پیش از ثبت سفارش</p></div><div class="value"><b>همکاری بلندمدت</b><p>نگاه حرفه‌ای به ارتباط با خریداران و شرکای تجاری</p></div></div>
+</div></section>
+<div class="cta"><h2>برای همکاری آماده‌ایم</h2><p>برای دریافت اطلاعات محصولات، مشخصات، شرایط تأمین و ثبت درخواست خرید عمده با ما در ارتباط باشید.</p><a class="btn gold" href="#contact">ارتباط با تیم پارس کاپیر</a></div>
+<section id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">CONTACT</div><h2>تماس و درخواست همکاری</h2><p>پیام خود را ثبت کنید تا درخواست شما برای ارتباط تجاری آماده شود.</p></div>
+<div class="contact-grid"><div class="contact-card"><h3>درخواست اطلاعات یا خرید</h3><label>نام و نام شرکت</label><input id="name" class="field" placeholder="نام شما / نام شرکت"><label>کشور</label><input id="country" class="field" placeholder="کشور محل فعالیت"><label>محصول موردنظر</label><select id="item" class="field"><option>انجیر خشک ایرانی</option><option>زعفران ایرانی</option><option>پیاز زعفران</option><option>سایر / همکاری تجاری</option></select><label>توضیحات</label><textarea id="message" class="field" rows="3" placeholder="مقدار موردنیاز، نوع بسته‌بندی یا سؤال شما"></textarea><button class="btn" style="width:100%" onclick="sendRequest()">آماده‌سازی درخواست</button><p class="note">برای فعال‌سازی ارسال مستقیم، شماره واتساپ رسمی کسب‌وکار باید در کد سایت ثبت شود.</p></div>
+<div><h3 style="color:var(--green)">پارس کاپیر</h3><p style="color:var(--muted);font-size:14px">تأمین و عرضه محصولات منتخب ایرانی</p><p>📍 شیراز، ایران</p><p>✉️ ایمیل: <span style="color:var(--muted)">پس از ثبت ایمیل رسمی تکمیل شود</span></p><p>☎️ تلفن و واتساپ: <span style="color:var(--muted)">پس از ثبت شماره رسمی تکمیل شود</span></p><hr style="border:0;border-top:1px solid var(--line);margin:25px 0"><p class="note">این نسخه برای معرفی برند و دریافت درخواست اولیه طراحی شده است. پرداخت آنلاین، پنل مدیریت و ثبت سفارش سرورمحور پس از اتصال به سرویس‌های مربوطه قابل اضافه شدن است.</p></div>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><div class="brand" style="color:#fff"><span class="mark">P</span><span>پارس کاپیر<small style="color:#aebdb4">PARS CAPER</small></span></div><small>© <span id="year"></span> Pars Caper. تمامی حقوق محفوظ است.</small><small>طعم اصالت ایران، برای بازارهای جهان</small></div></footer>
+<button class="cartbar" onclick="showRequest()">درخواست شما <span id="count">۰</span></button><div class="toast" id="toast"></div>
+<script>
+const requests=[];
+const digits=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+document.getElementById('year').textContent=new Date().getFullYear();
+function notify(t){const el=document.getElementById('toast');el.textContent=t;el.classList.add('show');setTimeout(()=>el.classList.remove('show'),2300)}
+function add(p){requests.push(p);document.getElementById('count').textContent=digits(requests.length);notify('به فهرست درخواست اضافه شد: '+p)}
+function showRequest(){if(!requests.length){notify('هنوز محصولی به درخواست اضافه نکرده‌اید.');return}document.getElementById('item').value=requests[0];document.getElementById('message').value='محصولات موردنظر: '+requests.join('، ');document.getElementById('contact').scrollIntoView({behavior:'smooth'})}
+function sendRequest(){const name=document.getElementById('name').value.trim(),country=document.getElementById('country').value.trim(),item=document.getElementById('item').value,msg=document.getElementById('message').value.trim();if(!name){notify('لطفاً نام خود را وارد کنید.');return}const body=`درخواست همکاری پارس کاپیر\nنام: ${name}\nکشور: ${country}\nمحصول: ${item}\nتوضیحات: ${msg}`;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(body).then(()=>notify('متن درخواست کپی شد؛ آماده ارسال است.')).catch(()=>notify('اطلاعات وارد شد؛ امکان کپی خودکار نیست.'))}else{window.prompt('متن درخواست را کپی کنید:',body)}}
+</script>
+</body></html>
